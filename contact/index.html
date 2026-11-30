@@ -5,105 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact · Enablehero</title>
   <meta name="description" content="Talk to Enablehero about growth, marketing and sales, education development or AI-first product development." />
+  <meta name="theme-color" content="#f7f7f5" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="preload" href="/assets/fonts/geist-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/assets/site.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <div class="bar">
-        <a class="logo" href="/" aria-label="Enablehero home"><span class="logo-word">Enablehero<span class="logo-dot"></span></span><span class="logo-tag">Strategy &middot; Learning &middot; AI</span></a>
-        <nav class="menu" aria-label="Main">
-          <div class="dd">
-            <button class="dd-toggle" type="button" aria-expanded="false" aria-haspopup="true">Capabilities</button>
-            <div class="dd-panel">
-            <a href="/growth-marketing-sales/"><strong>Growth, Marketing and Sales</strong><span>Strategy, markets and the commercial engine</span></a>
-            <a href="/education-development/"><strong>Education Development</strong><span>Institutions, programmes and capability at scale</span></a>
-            <a href="/ai-first-product-development/"><strong>AI-first Product Development</strong><span>Products and services with AI at the core</span></a>
-            </div>
-          </div>
-          <a class="btn" href="/contact/">Contact</a>
-        </nav>
-      </div>
+  <header class="nav">
+    <div class="in">
+      <a class="logo" href="/" aria-label="Enablehero home"><span class="wordmark">Enablehero<span class="dot"></span></span><span class="label logo-tag">Strategy &middot; Learning &middot; AI</span></a>
+      <nav class="menu" aria-label="Main">
+        <div class="dd">
+          <button class="dd-toggle" type="button" aria-expanded="false" aria-haspopup="true">Capabilities</button>
+          <div class="dd-panel glass"><a href="/growth-marketing-sales/"><strong>Growth, Marketing and Sales</strong><span>Strategy, markets and the commercial engine</span></a><a href="/education-development/"><strong>Education Development</strong><span>Institutions, programmes and capability at scale</span></a><a href="/ai-first-product-development/"><strong>AI-first Product Development</strong><span>Products and services with AI at the core</span></a><a href="/mergers-acquisitions/"><strong>Mergers &amp; Acquisitions</strong><span>Deals that create value long after closing</span></a></div>
+        </div>
+        <a class="btn dark sm" href="/contact/">Contact</a>
+      </nav>
     </div>
   </header>
-
   <main>
-    <div class="wrap">
-      <section class="page-head contact-head">
-        <div class="contact-title">
-          <p class="page-title">Contact</p>
-          <h1>Let&rsquo;s create lasting value together.</h1>
-        </div>
-        <div>
-          <a class="mail" href="mailto:team@enablehero.com">team@enablehero.com</a>
-          <div class="mail-actions">
-            <a class="btn" href="mailto:team@enablehero.com">Write an email</a>
-            <button class="btn line" type="button" id="copy" data-email="team@enablehero.com">Copy address</button>
-          </div>
-        </div>
-        <div class="offices">
-          <div class="office">
-            <h3>United Kingdom</h3>
-            <address>71-75 Shelton Street, Covent Garden<br />London WC2H 9JQ, United Kingdom</address>
-          </div>
-          <div class="office">
-            <h3>Tallinn, Estonia</h3>
-            <address>Ahtri tn 12, 10151 Tallinn<br />Estonia</address>
-          </div>
-        </div>
-      </section>
-      <figure class="map" style="aspect-ratio:1000/600">
+  <section class="band"><div class="cell" style="padding-top:clamp(64px,7vw,96px)">
+    <div class="hero-top">
+      <div><p class="label eyebrow">Contact</p><h1 class="h1">Let&rsquo;s create lasting value <span class="mk u">together.<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 C 40 3, 90 11, 130 6 S 185 4, 198 7"/></svg></span></h1></div>
+      <div class="side">
+        <a class="mail" href="mailto:team@enablehero.com">team@enablehero.com</a>
+        <div class="acts"><a class="btn dark" href="mailto:team@enablehero.com">Write an email <span class="arr" aria-hidden="true">→</span></a><button class="btn light" type="button" id="copy" data-email="team@enablehero.com">Copy address</button></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="cell open-bottom" style="padding-top:var(--pad)">
+    <div class="media map"><span class="label tag">Fig. 01</span>
       <img src="/assets/img/map-europe.svg" alt="Map of Europe with pins in Tallinn and London" />
-      <button class="pin" type="button" style="left:84.29%;top:24.49%" aria-describedby="tip-tallinn"><span class="pin-label">Tallinn</span><span class="pin-tip" role="tooltip" id="tip-tallinn">Ahtri tn 12, 10151 Tallinn<br />Estonia</span></button>
-      <button class="pin" type="button" style="left:26.46%;top:78.90%" aria-describedby="tip-london"><span class="pin-label">London</span><span class="pin-tip" role="tooltip" id="tip-london">71-75 Shelton Street, Covent Garden<br />London WC2H 9JQ, United Kingdom</span></button>
-        </figure>
+      <button class="pin" type="button" style="left:84.29%;top:24.49%" aria-describedby="tip-tallinn"><span class="pl">Tallinn</span><span class="tip" role="tooltip" id="tip-tallinn">Ahtri tn 12, 10151 Tallinn<br />Estonia</span></button>
+      <button class="pin" type="button" style="left:26.46%;top:78.90%" aria-describedby="tip-london"><span class="pl">London</span><span class="tip" role="tooltip" id="tip-london">71-75 Shelton Street, Covent Garden<br />London WC2H 9JQ, United Kingdom</span></button>
     </div>
+    <div class="wall c2" style="margin-top:var(--pad)">
+      <div><h3 style="margin-top:0">United Kingdom</h3><address>71-75 Shelton Street, Covent Garden<br />London WC2H 9JQ, United Kingdom</address></div>
+      <div><h3 style="margin-top:0">Tallinn, Estonia</h3><address>Ahtri tn 12, 10151 Tallinn<br />Estonia</address></div>
+    </div>
+  </div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="foot-top">
-        <a class="logo" href="/" aria-label="Enablehero home"><span class="logo-word">Enablehero<span class="logo-dot"></span></span><span class="logo-tag">Strategy &middot; Learning &middot; AI</span></a>
-        <div class="foot-cols">
-          <div>
-            <h4>Capabilities</h4>
-            <a href="/growth-marketing-sales/">Growth, Marketing and Sales</a>
-            <a href="/education-development/">Education Development</a>
-            <a href="/ai-first-product-development/">AI-first Product Development</a>
-          </div>
-          <div>
-            <h4>Company</h4>
-            <a href="/contact/">Contact</a>
-            <a href="/credits/">Photo credits</a>
-          </div>
-        </div>
-      </div>
-      <div class="foot-bottom">
-        <span>&copy; 2026 Enablehero O&Uuml; &middot; All rights reserved</span>
-      </div>
+  <div class="ink">
+  <footer class="band"><div class="cell" style="padding-top:64px;padding-bottom:64px">
+    <div class="foot">
+      <a class="logo" href="/" aria-label="Enablehero home"><span class="wordmark" style="font-size:1.6rem">Enablehero<span class="dot"></span></span><span class="label logo-tag">Strategy &middot; Learning &middot; AI</span></a>
+      <div><h2>Capabilities</h2><a href="/growth-marketing-sales/">Growth, Marketing and Sales</a><a href="/education-development/">Education Development</a><a href="/ai-first-product-development/">AI-first Product Development</a><a href="/mergers-acquisitions/">Mergers &amp; Acquisitions</a></div>
+      <div><h2>Company</h2><a href="/contact/">Contact</a></div>
     </div>
-  </footer>
-
-  <script>
-    (function () {
-      var dd = document.querySelector('.dd');
-      var btn = dd.querySelector('.dd-toggle');
-      function set(open) { dd.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
-      btn.addEventListener('click', function (e) { e.stopPropagation(); set(!dd.classList.contains('open')); });
-      document.addEventListener('click', function (e) { if (!dd.contains(e.target)) set(false); });
-      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); btn.focus(); } });
-    })();
-    document.getElementById('copy').addEventListener('click', function () {
-      var b = this;
-      navigator.clipboard.writeText(b.dataset.email).then(function () {
-        b.textContent = 'Copied';
-        setTimeout(function () { b.textContent = 'Copy address'; }, 2000);
-      });
-    });
-  </script>
+  </div></footer>
+  <div><div class="cell tight"><span class="label">&copy; 2026 Enablehero O&Uuml; &middot; All rights reserved</span></div></div>
+  </div>
+  <script src="/assets/site.js" defer></script>
 </body>
 </html>
