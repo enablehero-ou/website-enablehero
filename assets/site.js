@@ -64,7 +64,13 @@
       el.innerHTML = '<svg viewBox="0 0 400 430" aria-hidden="true"><defs>' + radial(a, keyStops(c)) + radial(g, [[0, c, .5], [.5, c, .16], [1, c, 0]], .5, .5) + '</defs>' +
         '<circle cx="200" cy="190" r="200" fill="url(#' + g + ')"/><g class="sh"></g><circle cx="200" cy="190" r="130" fill="url(#' + a + ')" filter="url(#eh-fine)"/></svg>';
       var A = q(el, a), sh = el.querySelector('.sh');
-      return function (nx, ny) { setF(A, nx, ny, .3); sh.innerHTML = dots(200 - nx * 30, 372, 140, 18, c, .55); }; }
+      return function (nx, ny) { setF(A, nx, ny, .3); sh.innerHTML = dots(200 - nx * 30, 372, 140, 18, c, .55); }; },
+    /* two spheres becoming one: the brand sphere (c) meets an iris partner, the overlap deepens */
+    merge: function (el, c) { var a = uid(), b = uid();
+      el.innerHTML = '<svg viewBox="0 0 440 400" aria-hidden="true"><defs>' + radial(a, keyStops(c)) + radial(b, keyStops(P.iris)) + '</defs><g class="sh"></g>' +
+        '<g filter="url(#eh-fine)"><circle cx="160" cy="180" r="120" fill="url(#' + a + ')"/><circle cx="280" cy="180" r="120" fill="url(#' + b + ')" style="mix-blend-mode:multiply"/></g></svg>';
+      var A = q(el, a), Bb = q(el, b), sh = el.querySelector('.sh');
+      return function (nx, ny) { setF(A, nx, ny, .3); setF(Bb, nx, ny, .3); sh.innerHTML = dots(220 - nx * 36, 352, 200, 20); }; }
   };
 
   /* shared grain filter */
