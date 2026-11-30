@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#131413"/>
-  <g fill="#fff">
+  <defs><radialGradient id="o" cx=".5" cy=".5" r=".5" fx=".3" fy=".27"><stop offset="0" stop-color="#f9c7aa"/><stop offset=".55" stop-color="#ee6a2c"/><stop offset="1" stop-color="#6b2a0c"/></radialGradient></defs>
+  <rect width="512" height="512" rx="112" fill="#121212"/>
+  <g fill="#f7f7f5">
     <rect x="108" y="152" width="40" height="208"/>
     <rect x="108" y="152" width="112" height="40"/>
     <rect x="108" y="236" width="96" height="40"/>
@@ -9,4 +10,5 @@
     <rect x="364" y="152" width="40" height="208"/>
     <rect x="260" y="236" width="144" height="40"/>
   </g>
+  <circle cx="440" cy="338" r="24" fill="url(#o)"/>
 </svg>
